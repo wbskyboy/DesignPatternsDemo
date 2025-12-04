@@ -66,6 +66,17 @@ DesignPatternsDemo/
 4. 点击"English"按钮可以切换到英文界面
 5. 代码示例在底部的标签页中，可以切换查看不同的示例
 
+## 运行效果展示
+
+- 创建型设计模式
+![Image](./Images/创建型设计模式.png)
+
+- 结构型设计模式
+![Image](./Images/结构型设计模式.png)
+
+- 行为型设计模式
+![Image](./Images/行为型设计模式.png)
+
 ## 开发说明
 
 如果需要添加新的设计模式或修改现有内容，可以编辑 `Services/DesignPatternService.cs` 文件。
